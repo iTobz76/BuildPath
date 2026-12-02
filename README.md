@@ -2,7 +2,7 @@
 
 Licensed under the [MIT License](LICENSE). Copyright (c) 2026 Tobz.
 
-**Use it here!** [learn.perthhomelab.dev](https://learn.perthhomelab.dev)
+**Use it here! ->** [learn.perthhomelab.dev](https://learn.perthhomelab.dev)
 
 
 Learn to code by building. Short, interactive lessons in **Swift**, **Python** and **HTML**, where every course ends with something you actually made.
