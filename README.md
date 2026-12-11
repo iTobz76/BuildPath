@@ -12,6 +12,7 @@ Licensed under the [MIT License](LICENSE). Copyright (c) 2026 Tobz.
   [![PocketBase](https://img.shields.io/badge/PocketBase-B4005E?style=for-the-badge&logo=pocketbase&logoColor=white)](https://github.com/pocketbase)
 * **Developed With:** 
   [![Claude](https://img.shields.io/badge/Claude-D97706?style=for-the-badge&logo=claude&logoColor=white)](https://claude.com/product/overview)
+  [![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)](https://github.com/features/copilot)
 
 Learn to code by building. Short, interactive lessons in **Swift**, **Python** and **HTML**, where every course ends with something you actually made.
 
