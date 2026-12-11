@@ -2,8 +2,16 @@
 
 Licensed under the [MIT License](LICENSE). Copyright (c) 2026 Tobz.
 
+<img width="1267" height="500" alt="BuildPath" src="https://github.com/user-attachments/assets/e109a3bb-0faa-4756-945f-46fb4deab738" />
+
 **Use it here! ->** [learn.perthhomelab.dev](https://learn.perthhomelab.dev)
 
+* **Built With:** SwiftUI, `xtool` in WSL (Windows Subsystem for Linux), and HTML.
+* **Logins Powered By:** 
+  [![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://github.com/cloudflare) 
+  [![PocketBase](https://img.shields.io/badge/PocketBase-B4005E?style=for-the-badge&logo=pocketbase&logoColor=white)](https://github.com/pocketbase)
+* **Developed With:** 
+  [![Claude](https://img.shields.io/badge/Claude-D97706?style=for-the-badge&logo=claude&logoColor=white)](https://claude.com/product/overview)
 
 Learn to code by building. Short, interactive lessons in **Swift**, **Python** and **HTML**, where every course ends with something you actually made.
 
