@@ -4,7 +4,7 @@
 
 BuildPath is a learning app with short, interactive courses in Swift, Python, HTML and AI literacy. Practise by completing coding challenges, then finish each course with a practical project or takeaway.
 
-[Try BuildPath](https://learn.perthhomelab.dev) · [MIT License](LICENSE)
+[Try BuildPath Here!](https://learn.perthhomelab.dev) · [MIT License](LICENSE)
 
 <img width="1267" height="500" alt="BuildPath" src="https://github.com/user-attachments/assets/e109a3bb-0faa-4756-945f-46fb4deab738" />
 
